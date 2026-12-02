@@ -1,0 +1,5 @@
+Asha Patel
+Role: Data Analyst
+Skills: Python, SQL, Tableau
+Experience: Built data quality checks and weekly reporting dashboards for a retail team.
+Education: BSc in Statistics

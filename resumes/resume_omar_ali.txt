@@ -1,0 +1,5 @@
+Omar Ali
+Role: Backend Engineer
+Skills: Go, PostgreSQL, Docker
+Experience: Built REST APIs for an inventory management system.
+Education: BSc in Computer Science
